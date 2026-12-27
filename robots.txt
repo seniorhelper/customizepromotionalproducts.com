@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /order-received/
+Disallow: /order-canceled/
 
-Sitemap: https://customizepromotionalproducts.com/sitemap.xml
+Sitemap: https://www.customizepromotionalproducts.com/sitemap.xml

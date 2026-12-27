@@ -1,0 +1,187 @@
+{
+ "site": "https://www.customizepromotionalproducts.com",
+ "updated": "2026-12-27",
+ "design_link": "https://www.customizepromotionalproducts.com/design/?product={slug}&color={color}&text={text}",
+ "order_rules": {
+  "online_max_units_per_design": 24,
+  "type_quantity_twice_over": 12,
+  "above_max": "sample or written proof first",
+  "ships_to": "United States"
+ },
+ "art_rules": {
+  "min_line_in": {
+   "print": 0.014,
+   "embroidery": 0.05
+  },
+  "min_text_height_in": {
+   "embroidery": 0.25
+  },
+  "best_file": "SVG or PNG with a clear background",
+  "note": "Checker results are a guide, not a guarantee"
+ },
+ "products": [
+  {
+   "slug": "custom-coffee-mugs",
+   "name": "Coffee Mugs",
+   "url": "https://www.customizepromotionalproducts.com/custom-coffee-mugs/",
+   "summary": "Custom coffee mugs are ceramic mugs with your art baked into the coating by dye sublimation, so full color and photos work. The print wraps 9 inches around an 11 oz mug and stands 3.5 inches tall. Design yours free above, order a single mug to check it, then order the rest.",
+   "method": "full-color print",
+   "design_area_in": [
+    3,
+    2.82
+   ],
+   "colors": [
+    "White"
+   ],
+   "sizes": []
+  },
+  {
+   "slug": "custom-t-shirts",
+   "name": "T-Shirts",
+   "url": "https://www.customizepromotionalproducts.com/custom-t-shirts/",
+   "summary": "A custom T-shirt starts with a soft cotton tee and your art printed straight onto the fabric in full color. The front print runs up to 11.5 x 13.8 inches on small and medium shirts and 15 x 18 inches on larger ones. Design it free above, order one to try on, then order the team.",
+   "method": "full-color fabric print",
+   "design_area_in": [
+    11,
+    11
+   ],
+   "colors": [
+    "White",
+    "Black",
+    "Athletic Heather"
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ]
+  },
+  {
+   "slug": "custom-tote-bags",
+   "name": "Tote Bags",
+   "url": "https://www.customizepromotionalproducts.com/custom-tote-bags/",
+   "summary": "A custom tote bag is a sturdy cotton bag printed with your art on the front. Ours has a print area of 9.5 x 9.5 inches on a bag about 16 inches wide, so there is room for a real design. Preview it free above, order one to test, then order for the event.",
+   "method": "full-color fabric print",
+   "design_area_in": [
+    9.5,
+    9.5
+   ],
+   "colors": [
+    "Oyster",
+    "Black"
+   ],
+   "sizes": []
+  },
+  {
+   "slug": "custom-baseball-caps",
+   "name": "Baseball Caps",
+   "url": "https://www.customizepromotionalproducts.com/custom-baseball-caps/",
+   "summary": "Custom baseball caps are stitched, not printed. The front has about 5.5 x 2 inches to work with, up to 6 thread colors, and no fades or photos. Letters should be at least a quarter inch tall and lines at least 0.05 inch thick. The free tool above checks all of that.",
+   "method": "embroidery, up to 6 thread colors",
+   "design_area_in": [
+    5.5,
+    2
+   ],
+   "colors": [
+    "White",
+    "Black",
+    "Navy",
+    "Khaki",
+    "Stone"
+   ],
+   "sizes": []
+  },
+  {
+   "slug": "custom-hoodies",
+   "name": "Hoodies",
+   "url": "https://www.customizepromotionalproducts.com/custom-hoodies/",
+   "summary": "A custom hoodie is a heavy cotton-blend pullover with your art printed on the chest in full color. The front print area is about 11 x 11 inches on a small and grows to 13 x 13 on an XL, because it has to stay above the pocket. Design it free above, then order one to wear for a week.",
+   "method": "full-color fabric print",
+   "design_area_in": [
+    10,
+    9.05
+   ],
+   "colors": [
+    "White",
+    "Black",
+    "Navy"
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ]
+  },
+  {
+   "slug": "custom-pens",
+   "name": "Pens",
+   "url": "https://www.customizepromotionalproducts.com/custom-pens/",
+   "summary": "There are two kinds of custom pens. Engraved metal pens are gifts, sold one at a time. Plastic giveaway pens are sold by the box, often 100 or more, and cost far less each. The free tool above shows your logo at pen size, which is the part most people get wrong.",
+   "method": "laser engraving, no color",
+   "design_area_in": [
+    2,
+    0.352
+   ],
+   "colors": [
+    "Silver",
+    "Black",
+    "Gold"
+   ],
+   "sizes": []
+  },
+  {
+   "slug": "custom-tumblers",
+   "name": "Tumblers",
+   "url": "https://www.customizepromotionalproducts.com/custom-tumblers/",
+   "summary": "A custom tumbler is a stainless steel cup with a lid and your art printed on the outside in full color. A 20 oz tumbler has a tall, narrow face, so upright designs work best. Design yours free above and send it to us for a firm price and a proof.",
+   "method": "full-color print",
+   "design_area_in": [
+    2.6,
+    4.29
+   ],
+   "colors": [
+    "White",
+    "Black"
+   ],
+   "sizes": []
+  },
+  {
+   "slug": "custom-die-cut-stickers",
+   "name": "Die-Cut Stickers",
+   "url": "https://www.customizepromotionalproducts.com/custom-die-cut-stickers/",
+   "summary": "Die-cut stickers are vinyl stickers cut to the shape of your art instead of a plain square. They are the lowest-cost item we carry, which makes them a good first test of a new logo. Common sizes run from 2 to 6 inches. Preview yours free above.",
+   "method": "full-color print",
+   "design_area_in": [
+    3,
+    3
+   ],
+   "colors": [
+    "White"
+   ],
+   "sizes": []
+  },
+  {
+   "slug": "custom-journals-and-notebooks",
+   "name": "Journals & Notebooks",
+   "url": "https://www.customizepromotionalproducts.com/custom-journals-and-notebooks/",
+   "summary": "A custom notebook carries your art on a cover that gets opened again and again in meetings. Our everyday pick is a 5.5 x 8.5 inch notebook with dotted pages and a full-color cover. Design the cover free above, order one to flip through, then order the stack.",
+   "method": "full-color print",
+   "design_area_in": [
+    4,
+    4
+   ],
+   "colors": [
+    "White",
+    "Kraft",
+    "Black"
+   ],
+   "sizes": []
+  }
+ ]
+}
