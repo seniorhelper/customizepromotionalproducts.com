@@ -9,7 +9,7 @@ function lightInk(h){var n=parseInt(h.slice(1),16),l=(n>>16)*.3+((n>>8)&255)*.59
 function apply(d){var c=d.canvas||A.wordmark(d.t,d);mock.setArt(c).fitAll(.98);ids.forEach(function(i){var h=(d.tint||{})[i];mock.setTint(i,h||null);mock.setInk(i,h&&lightInk(h)?"#ffffff":null);});}
 var order=[1,7,2,8,5,6,4,9,3];
 function frame(now){if(!t0)t0=now;var t=(now-t0)/1000,busy=false;order.forEach(function(id,k){var p=Math.max(0,Math.min(1,(t-k*.13)/.42));if(p<1)busy=true;mock.setProg(id,p);});mock.draw();if(busy)raf=requestAnimationFrame(frame);else raf=0;}
-function show(d){cancelAnimationFrame(raf);t0=0;apply(d);if(calm){order.forEach(function(i){mock.setProg(i,1);});mock.draw();}else{order.forEach(function(i){mock.setProg(i,0);});raf=requestAnimationFrame(frame);}}
+function show(d){cancelAnimationFrame(raf);t0=0;apply(d);if(calm||mock.soft){order.forEach(function(i){mock.setProg(i,1);});mock.draw();}else{order.forEach(function(i){mock.setProg(i,0);});raf=requestAnimationFrame(frame);}}
 function tick(){if(!auto||!vis||document.hidden)return;di=(di+1)%DEMO.length;show(DEMO[di]);}
 function stop(){auto=false;clearInterval(timer);if(pause)pause.hidden=true;}
 function start(){
